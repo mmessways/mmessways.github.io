@@ -1,2 +1,0 @@
-const menu=document.querySelector('.menu');menu?.addEventListener('click',()=>{const nav=document.querySelector('.nav nav');nav?.classList.toggle('open');menu.setAttribute('aria-expanded',nav?.classList.contains('open')?'true':'false')});
-document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const el=document.querySelector(a.getAttribute('href'));if(el){e.preventDefault();el.scrollIntoView({behavior:'smooth'})}}));
