@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#050505"><meta name="description" content="Coordonnées de MESSWAYS."><link rel="stylesheet" href="../assets/style.css"><title>Éditeur du site — MESSWAYS</title><link rel="icon" type="image/png" href="../assets/messways-mark-white.png"></head><body>
+<header class="nav"><a class="brand brand-text" href="../index.html">MESSWAYS</a><nav><a href="../index.html">Accueil</a><a href="services.html">Services</a><a href="formations.html">Formation</a><a href="contact.html">Contact</a><a href="dashboard.html">Mes souhaits</a></nav><a class="nav-cta" href="contact.html">Travaillons ensemble <span>→</span></a><button class="menu" aria-label="Ouvrir le menu" aria-expanded="false">☰</button></header>
+<main class="inner legal"><div class="page-head"><div class="section-index">MESSWAYS / CONTACT</div><div><h1>Éditeur<br><span>du site.</span></h1><p>MESSWAYS — Lomé, Togo.</p></div></div><article><h2>MESSWAYS</h2><p>E-mail : <a href="mailto:info.messways@gmail.com">info.messways@gmail.com</a><br>Téléphone : <a href="tel:+22899763317">+228 99 76 33 17</a></p></article></main>
+<footer class="footer"><div class="foot-top"><a class="brand brand-text" href="../index.html">MESSWAYS</a><p>Imagine. Crée. Réalise.<br>Des idées transformées en solutions concrètes.</p><a class="foot-mail" href="mailto:info.messways@gmail.com">info.messways@gmail.com ↗</a></div><div class="foot-bottom"><span>© 2026 MESSWAYS · Lomé, Togo</span><div><a href="contact.html">Contact</a></div><span class="mono">DESIGN / WEB / DIGITAL</span></div></footer><script src="../assets/app.js"></script><div class="messways-page-loader" id="messwaysPageLoader" aria-hidden="true"><div class="messways-loader-inner"><div class="messways-loader-wordmark">MESS<span>WAYS</span></div><div class="messways-loader-track"><span class="messways-loader-progress"></span></div><div class="messways-loader-caption">CHARGEMENT</div></div></div>
+<script>
+(function(){
+  const loader=document.getElementById('messwaysPageLoader');
+  if(!loader) return;
+  let active=false;
+  function show(){if(active)return;active=true;loader.classList.add('is-active');loader.setAttribute('aria-hidden','false');}
+  document.addEventListener('click',function(event){
+    const link=event.target.closest('a[href]');
+    if(!link||event.defaultPrevented||event.button!==0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;
+    if(link.target&&link.target.toLowerCase()!=='_self')return;
+    if(link.hasAttribute('download'))return;
+    const raw=link.getAttribute('href')||'';
+    if(!raw||raw[0]==='#'||/^(mailto:|tel:|javascript:)/i.test(raw))return;
+    let target;try{target=new URL(raw,location.href)}catch(e){return;}
+    if(target.origin!==location.origin)return;
+    if(target.pathname===location.pathname&&target.search===location.search&&target.hash)return;
+    show();
+  },true);
+  window.addEventListener('pageshow',function(){active=false;loader.classList.remove('is-active');loader.setAttribute('aria-hidden','true');});
+})();
+</script></body></html>

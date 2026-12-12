@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+
+<html lang="fr"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="#050505" name="theme-color"/><meta content="Découvrez les services MESSWAYS : création de sites web, web design, identité visuelle, design graphique et solutions documentaires à Lomé." name="description"/><link href="../assets/style.css" rel="stylesheet"/><title>Services — MESSWAYS</title><link href="../assets/messways-mark-white.png" rel="icon" type="image/png"/></head><body>
+<header class="nav"><a class="brand brand-text" href="../index.html">MESSWAYS</a><nav><a href="../index.html">Accueil</a><a href="services.html">Services</a><a href="formations.html">Formation</a><a href="contact.html">Contact</a><a href="dashboard.html">Mes souhaits</a></nav><a class="nav-cta" href="contact.html">Travaillons ensemble <span>→</span></a><button aria-expanded="false" aria-label="Ouvrir le menu" class="menu">☰</button></header>
+<main class="inner services-page">
+<div class="page-head"><div class="section-index">MESSWAYS / NOS EXPERTISES</div><div><h1>Des idées.<br/><span>Des solutions.</span></h1><p>Du premier croquis à la mise en ligne, nous imaginons et réalisons des solutions créatives, utiles et cohérentes avec votre activité. Choisissez un service pour découvrir ce qu’il comprend.</p></div></div>
+<section class="catalogue service-catalogue" id="catalogue"><div class="section-head"><div><span class="mono">01 / NOS SERVICES</span><h2>Ce qu’il faut.<br/>Bien fait.</h2></div><p>Des prestations pensées pour les entrepreneurs, les entreprises, les associations, les écoles et les indépendants.</p></div>
+<div class="course-grid course-grid-linked service-grid">
+<a class="course-card" href="service-web.html"><span class="mono">01 / WEB &amp; TECHNOLOGIE</span><span class="course-card-arrow">↗</span><img alt="Illustration du parcours web" loading="lazy" src="../assets/photo-webdev.jpg"/><h2>Développement web &amp; applications</h2><p>Des sites web rapides, accessibles et adaptés aux besoins de votre organisation.</p><div class="course-card-meta"><span>Sites vitrines · Pages web · Applications</span><b>Sur devis</b></div><span class="course-card-link">Découvrir la prestation <span>→</span></span></a>
+<a class="course-card" href="service-graphisme.html"><span class="mono">02 / IDENTITÉ &amp; CRÉATION</span><span class="course-card-arrow">↗</span><img alt="Illustration du parcours graphisme" loading="lazy" src="../assets/photo-creative.jpg"/><h2>Design graphique &amp; identité visuelle</h2><p>Une image de marque reconnaissable et des supports de communication cohérents.</p><div class="course-card-meta"><span>Logo · Branding · Print</span><b>Sur devis</b></div><span class="course-card-link">Découvrir la prestation <span>→</span></span></a>
+<a class="course-card" href="service-documents.html"><span class="mono">03 / DOCUMENTS &amp; SUPPORTS</span><span class="course-card-arrow">↗</span><img alt="Illustration du parcours documents" loading="lazy" src="../assets/photo-office.jpg"/><h2>Documents &amp; reproduction</h2><p>Des documents soignés, lisibles et prêts à être partagés ou imprimés.</p><div class="course-card-meta"><span>Mise en page · Reproduction · Finition</span><b>Sur devis</b></div><span class="course-card-link">Découvrir la prestation <span>→</span></span></a>
+</div></section>
+<section class="training-format service-approach"><div><span class="mono">02 / NOTRE APPROCHE</span><h2>Du besoin<br/><span>au résultat.</span></h2></div><div><p>Nous commençons par comprendre votre activité, votre public et le résultat attendu. Nous définissons ensuite le périmètre, les étapes et le devis avant de passer à la création.</p><p>Vous gardez une vision claire de l’avancement et pouvez valider les grandes étapes. Chaque prestation est adaptée à votre projet : pas de solution standard imposée.</p></div></section>
+<section class="training-conditions service-conditions"><div><span class="mono">04 / UN PROJET EN TÊTE ?</span><h2>Parlons de votre besoin.</h2></div><div><p>Expliquez-nous votre objectif, le type de support souhaité et votre échéance. Nous reviendrons vers vous avec des précisions et une proposition adaptée.</p><a class="button light" href="contact.html">Parler de mon projet <span class="round-arrow">→</span></a></div></section>
+</main>
+<footer class="footer"><div class="foot-top"><a class="brand brand-text" href="../index.html">MESSWAYS</a><p>Imagine. Crée. Réalise.<br/>Des idées transformées en solutions concrètes.</p><a class="foot-mail" href="mailto:info.messways@gmail.com">info.messways@gmail.com ↗</a></div><div class="foot-bottom"><span>© 2026 MESSWAYS · Lomé, Togo</span><div><a href="contact.html">Contact</a></div><span class="mono">DESIGN / WEB / DIGITAL</span></div></footer><script src="../assets/app.js"></script><div aria-hidden="true" class="messways-page-loader" id="messwaysPageLoader"><div class="messways-loader-inner"><div class="messways-loader-wordmark">MESS<span>WAYS</span></div><div class="messways-loader-track"><span class="messways-loader-progress"></span></div><div class="messways-loader-caption">CHARGEMENT</div></div></div>
+<script>
+(function(){
+  const loader=document.getElementById('messwaysPageLoader');
+  if(!loader) return;
+  let active=false;
+  function show(){if(active)return;active=true;loader.classList.add('is-active');loader.setAttribute('aria-hidden','false');}
+  document.addEventListener('click',function(event){
+    const link=event.target.closest('a[href]');
+    if(!link||event.defaultPrevented||event.button!==0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;
+    if(link.target&&link.target.toLowerCase()!=='_self')return;
+    if(link.hasAttribute('download'))return;
+    const raw=link.getAttribute('href')||'';
+    if(!raw||raw[0]==='#'||/^(mailto:|tel:|javascript:)/i.test(raw))return;
+    let target;try{target=new URL(raw,location.href)}catch(e){return;}
+    if(target.origin!==location.origin)return;
+    if(target.pathname===location.pathname&&target.search===location.search&&target.hash)return;
+    show();
+  },true);
+  window.addEventListener('pageshow',function(){active=false;loader.classList.remove('is-active');loader.setAttribute('aria-hidden','true');});
+})();
+</script></body></html>

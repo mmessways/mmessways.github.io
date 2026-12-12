@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+
+<html lang="fr"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="#050505" name="theme-color"/><meta content="MESSWAYS — Studio créatif indépendant : design graphique, web design, développement web et solutions documentaires." name="description"/><link href="../assets/style.css" rel="stylesheet"/><title>Contact — MESSWAYS</title><link href="../assets/messways-mark-white.png" rel="icon" type="image/png"/></head><body>
+<header class="nav"><a class="brand brand-text" href="../index.html">MESSWAYS</a><nav><a href="../index.html">Accueil</a><a href="services.html">Services</a><a href="formations.html">Formation</a><a href="contact.html">Contact</a><a href="dashboard.html">Mes souhaits</a></nav><a class="nav-cta" href="contact.html">Travaillons ensemble <span>→</span></a><button aria-expanded="false" aria-label="Ouvrir le menu" class="menu">☰</button></header>
+<main class="inner"><div class="page-head"><div class="section-index">MESSWAYS / CONTACT</div><div><h1>Parlons<br/><span>de votre projet.</span></h1><p>Vous avez une idée, un besoin de création ou une question sur nos formations ? Écrivez-nous, nous vous répondrons avec plaisir.</p></div></div><section class="contact-layout contact-layout-premium">
+<div class="contact-info">
+<span class="mono">NOUS JOINDRE</span>
+<a class="contact-email" href="mailto:info.messways@gmail.com">info.messways@gmail.com ↗</a><a href="tel:+22899763317">Téléphone · +228 99 76 33 17 ↗</a>
+<a href="https://wa.me/22899763317" rel="noopener" target="_blank">WhatsApp · +228 99 76 33 17 ↗</a>
+<p>Lomé, Togo<br/>Prestations sur demande<br/>Formations en ligne et en présentiel</p>
+<div class="contact-note"><span class="mono">UN PROJET EN TÊTE ?</span><p>Décrivez-nous votre besoin. Chaque demande est enregistrée pour être traitée avec attention.</p></div>
+</div>
+<form action="https://script.google.com/macros/s/AKfycbw_PiLyboAIFh9hgH1FG8cNriK3MjviWcWGEZfAyhg-nqz7bpVoFOjfvbEejuRcVHtMig/exec" class="messways-form" id="messwaysContactForm" method="POST" novalidate="" target="messwaysSubmitFrame">
+<input name="source" type="hidden" value="MESSWAYS Website — Contact"/>
+<div class="form-intro"><span class="mono">FORMULAIRE DE CONTACT</span><p>Les champs marqués d’un * sont obligatoires.</p></div>
+<div class="form-row">
+<label>Nom et prénom *<input autocomplete="name" maxlength="120" name="name" placeholder="Votre nom complet" required=""/></label>
+<label>Adresse e-mail *<input autocomplete="email" maxlength="180" name="email" placeholder="vous@exemple.com" required="" type="email"/></label>
+</div>
+<label>Numéro de téléphone *</label>
+<div class="phone-row">
+<select aria-label="Indicatif téléphonique" name="countryCode" required="">
+<option selected="" value="+228">+228 · Togo</option><option value="+230">+230 · Maurice</option><option value="+33">+33 · France</option><option value="+225">+225 · Côte d’Ivoire</option><option value="+221">+221 · Sénégal</option><option value="+229">+229 · Bénin</option><option value="+226">+226 · Burkina Faso</option><option value="+223">+223 · Mali</option><option value="+224">+224 · Guinée</option><option value="+237">+237 · Cameroun</option><option value="+234">+234 · Nigeria</option><option value="+1">+1 · USA / Canada</option><option value="+44">+44 · Royaume-Uni</option><option value="+49">+49 · Allemagne</option><option value="+91">+91 · Inde</option><option value="+27">+27 · Afrique du Sud</option>
+</select>
+<input autocomplete="tel-national" inputmode="tel" maxlength="25" name="phone" placeholder="Votre numéro de téléphone" required="" type="tel"/>
+</div>
+<label>Service souhaité *<select id="serviceSelect" name="service" required="">
+<option disabled="" selected="" value="">Choisissez un service ou une formation</option>
+<optgroup label="Prestations professionnelles">
+<option value="Développement web &amp; applications">Développement web &amp; applications</option>
+<option value="Design graphique &amp; identité visuelle">Design graphique &amp; identité visuelle</option>
+<option value="Documents &amp; reproduction">Documents &amp; reproduction</option>
+</optgroup>
+<optgroup label="Formations MESSWAYS">
+<option value="Formation — Informatique &amp; maîtrise de l’ordinateur">Informatique &amp; maîtrise de l’ordinateur</option>
+<option value="Formation — Microsoft Office &amp; bureautique">Microsoft Office &amp; bureautique</option>
+<option value="Formation — Design graphique &amp; Adobe Creative Cloud">Design graphique &amp; Adobe Creative Cloud</option>
+<option value="Formation — Internet &amp; outils numériques">Internet &amp; outils numériques</option>
+<option value="Formation — Intelligence artificielle &amp; IA générative">Intelligence artificielle &amp; IA générative</option>
+<option value="Formation — Création web &amp; programmation">Création web &amp; programmation</option>
+</optgroup>
+<option value="Autre demande">Autre demande</option>
+</select></label>
+<input id="formationField" name="formation" type="hidden" value=""/>
+<label>Adresse (facultatif)<input autocomplete="street-address" maxlength="240" name="address" placeholder="Ville, quartier ou adresse (facultatif)"/></label>
+<label>Votre message *<textarea maxlength="5000" name="message" placeholder="Décrivez votre projet, vos objectifs ou les informations que vous souhaitez obtenir…" required="" rows="5"></textarea></label>
+<div class="form-submit-row"><button class="button dark" id="contactSubmit" type="submit">Envoyer ma demande <span class="round-arrow">→</span></button><small>Vos informations sont transmises directement à notre registre de demandes MESSWAYS.</small></div>
+<p class="form-error" hidden="" id="formError" role="alert"></p>
+</form>
+<iframe class="form-submit-frame" id="messwaysSubmitFrame" name="messwaysSubmitFrame" title="Envoi sécurisé du formulaire"></iframe>
+</section>
+<div aria-hidden="true" aria-labelledby="mwModalTitle" aria-modal="true" class="mw-modal" id="mwModal" role="dialog">
+<div class="mw-modal-backdrop" data-modal-close=""></div><div class="mw-modal-card">
+<div class="mw-modal-symbol" id="mwModalSymbol">✓</div><span class="mono" id="mwModalEyebrow">MESSWAYS / CONTACT</span>
+<h2 id="mwModalTitle">Votre demande est envoyée.</h2><p id="mwModalText">Merci. Nous avons bien reçu votre message et reviendrons vers vous dès que possible.</p>
+<button class="button light" id="mwModalClose" type="button">Fermer <span class="round-arrow">×</span></button>
+</div></div></main>
+<footer class="footer"><div class="foot-top"><a class="brand brand-text" href="../index.html">MESSWAYS</a><p>Imagine. Crée. Réalise.<br/>Des idées transformées en solutions concrètes.</p><a class="foot-mail" href="mailto:info.messways@gmail.com">info.messways@gmail.com ↗</a></div><div class="foot-bottom"><span>© 2026 MESSWAYS · Lomé, Togo</span><div><a href="contact.html">Contact</a></div><span class="mono">DESIGN / WEB / DIGITAL</span></div></footer><script src="../assets/app.js"></script><script>
+(() => {
+ const form=document.getElementById('messwaysContactForm');
+ const service=document.getElementById('serviceSelect');
+ const formation=document.getElementById('formationField');
+ const submit=document.getElementById('contactSubmit');
+ const error=document.getElementById('formError');
+ const modal=document.getElementById('mwModal');
+ const modalTitle=document.getElementById('mwModalTitle');
+ const modalText=document.getElementById('mwModalText');
+ const modalSymbol=document.getElementById('mwModalSymbol');
+ const closeButton=document.getElementById('mwModalClose');
+ let waiting=false, fallbackTimer=null;
+ const showModal=(ok,title,message)=>{
+   modal.classList.toggle('is-error',!ok);
+   modalSymbol.textContent=ok?'✓':'!';
+   modalTitle.textContent=title;
+   modalText.textContent=message;
+   modal.classList.add('is-open');
+   modal.setAttribute('aria-hidden','false');
+   document.body.classList.add('modal-open');
+   closeButton.focus();
+ };
+ const closeModal=()=>{
+   modal.classList.remove('is-open');
+   modal.setAttribute('aria-hidden','true');
+   document.body.classList.remove('modal-open');
+ };
+ closeButton.addEventListener('click',closeModal);
+ modal.querySelectorAll('[data-modal-close]').forEach(el=>el.addEventListener('click',closeModal));
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&modal.classList.contains('is-open'))closeModal()});
+ const params=new URLSearchParams(location.search);
+ const serviceAliases={
+  'developpement-web':'Développement web & applications',
+  'design-graphique':'Design graphique & identité visuelle',
+  'documents-reproduction':'Documents & reproduction',
+  'service-web':'Développement web & applications',
+  'service-graphisme':'Design graphique & identité visuelle',
+  'service-documents':'Documents & reproduction'
+ };
+ const requestedService=params.get('service');
+ if(requestedService&&serviceAliases[requestedService]) service.value=serviceAliases[requestedService];
+ const courseNames={
+  ordinateur:'Informatique & maîtrise de l’ordinateur',
+  office:'Microsoft Office & bureautique',
+  design:'Design graphique & Adobe Creative Cloud',
+  internet:'Internet & outils numériques',
+  ia:'Intelligence artificielle & IA générative',
+  web:'Création web & programmation',
+  word:'Microsoft Word',
+  excel:'Microsoft Excel',
+  powerpoint:'Microsoft PowerPoint',
+  photoshop:'Adobe Photoshop',
+  illustrator:'Adobe Illustrator',
+  indesign:'Adobe InDesign',
+  fichiers:'Gestion des fichiers et dossiers',
+  email:'Navigation Internet et e-mail',
+  ia_generatif:'Intelligence artificielle générative',
+  html_css_js:'HTML, CSS et JavaScript'
+ };
+ const course=params.get('formation');
+ if(course&&courseNames[course]){
+   service.value='Formation — '+courseNames[course];
+   formation.value=courseNames[course];
+   form.elements.message.value='Bonjour, je souhaite obtenir des informations sur la formation : '+courseNames[course]+'. Merci de me préciser les prochaines disponibilités et les modalités d’inscription.';
+ } else if(params.get('objet')==='formation'){
+   service.value='Formation — Informatique & maîtrise de l’ordinateur';
+   formation.value=courseNames.ordinateur;
+ }
+ service.addEventListener('change',()=>{
+   formation.value=service.value.startsWith('Formation — ')?service.value.replace('Formation — ',''):'';
+ });
+ const setError=message=>{error.textContent=message;error.hidden=false};
+ form.addEventListener('submit',e=>{
+   e.preventDefault();
+   if(waiting)return;
+   error.hidden=true;
+   const required=[...form.querySelectorAll('[required]')];
+   const missing=required.find(el=>!String(el.value||'').trim());
+   if(missing){setError('Merci de compléter tous les champs obligatoires.');missing.focus();return}
+   const email=form.elements.email.value.trim();
+   if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){setError('Veuillez saisir une adresse e-mail valide.');form.elements.email.focus();return}
+   const digits=form.elements.phone.value.replace(/\D/g,'');
+   if(digits.length<6){setError('Veuillez saisir un numéro de téléphone valide.');form.elements.phone.focus();return}
+   waiting=true;submit.disabled=true;submit.classList.add('is-loading');
+   submit.innerHTML='Envoi en cours… <span class="round-arrow">…</span>';
+   form.elements.formation.value=service.value.startsWith('Formation — ')?service.value.replace('Formation — ',''):'';
+   // The Apps Script response posts a result message back from the hidden iframe.
+   fallbackTimer=window.setTimeout(()=>{
+     if(!waiting)return;
+     waiting=false;submit.disabled=false;submit.classList.remove('is-loading');
+     submit.innerHTML='Réessayer <span class="round-arrow">→</span>';
+     showModal(false,'Envoi non confirmé','Le serveur n’a pas confirmé la réception. Vérifiez votre connexion puis réessayez. Si le problème persiste, contactez-nous par e-mail ou WhatsApp.');
+   },25000);
+   form.submit();
+ });
+ window.addEventListener('message',event=>{
+   const data=event.data;
+   if(!data||data.type!=='messways_enquiry_result')return;
+   // Apps Script may return from script.google.com or its googleusercontent host.
+   if(!/(^|\.)google\.com$|(^|\.)googleusercontent\.com$/.test(new URL(event.origin).hostname))return;
+   if(fallbackTimer)clearTimeout(fallbackTimer);
+   waiting=false;submit.disabled=false;submit.classList.remove('is-loading');
+   submit.innerHTML='Envoyer ma demande <span class="round-arrow">→</span>';
+   if(data.success){
+     form.reset();formation.value='';service.selectedIndex=0;
+     showModal(true,'Votre demande est envoyée.','Merci pour votre confiance. Votre demande a bien été enregistrée. L’équipe MESSWAYS reviendra vers vous dès que possible.');
+   }else{
+     showModal(false,'Envoi impossible',data.message||'Une erreur est survenue lors de l’enregistrement. Veuillez réessayer.');
+   }
+ });
+})();
+</script><div aria-hidden="true" class="messways-page-loader" id="messwaysPageLoader"><div class="messways-loader-inner"><div class="messways-loader-wordmark">MESS<span>WAYS</span></div><div class="messways-loader-track"><span class="messways-loader-progress"></span></div><div class="messways-loader-caption">CHARGEMENT</div></div></div>
+<script>
+(function(){
+  const loader=document.getElementById('messwaysPageLoader');
+  if(!loader) return;
+  let active=false;
+  function show(){if(active)return;active=true;loader.classList.add('is-active');loader.setAttribute('aria-hidden','false');}
+  document.addEventListener('click',function(event){
+    const link=event.target.closest('a[href]');
+    if(!link||event.defaultPrevented||event.button!==0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;
+    if(link.target&&link.target.toLowerCase()!=='_self')return;
+    if(link.hasAttribute('download'))return;
+    const raw=link.getAttribute('href')||'';
+    if(!raw||raw[0]==='#'||/^(mailto:|tel:|javascript:)/i.test(raw))return;
+    let target;try{target=new URL(raw,location.href)}catch(e){return;}
+    if(target.origin!==location.origin)return;
+    if(target.pathname===location.pathname&&target.search===location.search&&target.hash)return;
+    show();
+  },true);
+  window.addEventListener('pageshow',function(){active=false;loader.classList.remove('is-active');loader.setAttribute('aria-hidden','true');});
+})();
+</script></body></html>
